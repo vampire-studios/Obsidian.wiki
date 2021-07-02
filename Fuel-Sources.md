@@ -6,7 +6,8 @@ This would add a new item:
 {
   "item": "minecraft:vanilla_item",
   "burn_time": 100
-}```
+}
+```
 
 This would add a new tag:
 `content\example\fuel_sources\add_vanilla_tag.json`
@@ -14,4 +15,5 @@ This would add a new tag:
 {
   "tag": "minecraft:vanilla_tag",
   "burn_time": 100
-}```
+}
+```
