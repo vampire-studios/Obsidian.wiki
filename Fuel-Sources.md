@@ -46,3 +46,5 @@ and the content of the file was:
 }
 ```
 then it would remove the spesified tag with the items inside of it from the game.
+
+You can also remove a fuel source if the file name includes _item or _tag and the file is empty
