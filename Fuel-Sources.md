@@ -28,7 +28,7 @@ then it would add the spesified tag with the items inside of it with the spesifi
 **Removing Fuel Sources**
 
 If we have a file like this 
-`content\example\fuel_sources\add_vanilla_item.json`
+`content\example\fuel_sources\remove_vanilla_item.json`
 and the content of the file was: 
 ```json
 {
