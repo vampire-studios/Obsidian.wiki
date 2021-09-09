@@ -1,3 +1,31 @@
+**Block types Obsidian Supports**
+- Simple block
+- Stairs
+- Slabs
+- Walls
+- Fences
+- Fence Gates
+- Lanterns
+- Horizontally Facing Block
+- Pillar
+- Campfire
+- Cake
+- Bed
+- Door
+- Trapdoor
+- Logs
+- Plants
+- Double Plants
+- Horizontally Facing Plants
+- Torches
+- Leaves
+- Buttons
+- Paths
+- Beehives
+- Chains
+- Panes
+- Dyeable blocks
+
 Super basic example
 
 ```json
